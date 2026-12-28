@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Build -->
+  <project path="build/make" name="platform_build" groups="pdk,sysui-studio" remote="cosmic-os" >
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="platform_build_soong" groups="pdk,tradefed,sysui-studio" remote="cosmic-os" />
+
+  <!-- Recovery -->
+  <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="cosmic-os" />
+
+  <!-- Vendor -->
+  <project path="vendor/cos" name="platform_vendor_cos" remote="cosmic-os" />
+
+  <!-- Device -->
+  <project path="device/cosmic/atv" name="device_cosmic_atv" remote="cosmic-os" />
+  <project path="device/cosmic/sepolicy" name="device_cosmic_sepolicy" remote="cosmic-os" />
+  <project path="device/generic/common" name="device_generic_common" groups="pdk" remote="cosmic-os" />
+  <project path="device/generic/goldfish" name="device_generic_goldfish" groups="pdk" remote="cosmic-os" />
+  <project path="device/qcom/sepolicy-legacy-um" name="device_qcom_sepolicy" groups="qcom,sdm660" revision="refs/heads/halley-release-legacy-um" remote="cosmic-os" />
+
+  <!-- Frameworks -->
+  <project path="frameworks/av" name="platform_frameworks_av" groups="pdk,sysui-studio" remote="cosmic-os" />
+  <project path="frameworks/base" name="platform_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="cosmic-os" />
+  <project path="frameworks/libs/systemui" name="platform_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="cosmic-os" />
+  <project path="frameworks/native" name="LineageOS/android_frameworks_native" groups="pdk,sysui-studio" />
+  <project path="cosmic-sdk" name="platform_cosmic-sdk" remote="cosmic-os" />
+  <project path="packages/modules/Connectivity" name="platform_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="cosmic-os" />
+  <project path="packages/services/Car" name="platform_packages_services_Car" groups="pdk-cw-fs,pdk-fs" remote="cosmic-os" />
+  <project path="system/core" name="LineageOS/android_system_core" groups="pdk" />
+
+  <!-- Hardware -->
+  <project path="hardware/cosmic/compat" name="platform_hardware_cosmic_compat" remote="cosmic-os" />
+  <project path="hardware/cosmic/generic-ims" name="platform_hardware_cosmic_generic-ims" remote="cosmic-os" />
+  <project path="hardware/cosmic/interfaces" name="platform_hardware_cosmic_interfaces" remote="cosmic-os" />
+  <project path="hardware/cosmic/wfd" name="platform_hardware_cosmic_wfd" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/common" name="platform_hardware_qcom-caf_common" groups="qcom" remote="cosmic-os" >
+    <!-- add guard for AOSP hardware/qcom dir -->
+    <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
+    <!-- add guards for CAF repositories -->
+    <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450-6.6/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
+  </project>
+
+  <!-- Apps -->
+  <project path="packages/apps/Galaxy" name="platform_packages_apps_Galaxy" remote="cosmic-os" />
+  <project path="packages/apps/Settings" name="platform_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="cosmic-os" />
+  <project path="packages/apps/SetupWizard" name="platform_packages_apps_SetupWizard" remote="cosmic-os" />
+  <project path="packages/apps/ThemePicker" name="LineageOS/android_packages_apps_ThemePicker" groups="pdk-fs,sysui-studio" />
+  <project path="packages/apps/Updater" name="platform_packages_apps_Updater" remote="cosmic-os" />
+  <project path="packages/apps/WallpaperPicker2" name="LineageOS/android_packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" />
+
+</manifest>

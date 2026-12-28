@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Repos without lineage-24.2 -->
+  <project path="external/openssh" name="platform_external_openssh" groups="pdk" remote="cosmic-os" />
+  <project path="packages/apps/Seedvault" name="platform_packages_apps_Seedvault" remote="cosmic-os" />
+  <project path="packages/apps/Twelve" name="platform_packages_apps_Twelve" remote="cosmic-os" />
+  <project path="packages/resources/devicesettings" name="platform_packages_resources_devicesettings" remote="cosmic-os" />
+  <project path="tools/extract-utils" name="platform_tools_extract-utils" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8250/audio" name="platform_hardware_qcom_audio" groups="qcom,kona" revision="refs/heads/halley-release-caf-sm8250" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8450/audio/pal" name="platform_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="refs/heads/halley-release-caf-sm8450" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="platform_hardware_qcom_audio-ar" groups="qcom,waipio-vendor" revision="refs/heads/halley-release-caf-sm8450" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8450/display" name="platform_hardware_qcom_display" groups="qcom" revision="refs/heads/halley-release-caf-sm8450" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8550/audio/agm" name="platform_vendor_qcom_opensource_agm" groups="qcom,kailua-audio" revision="refs/heads/halley-release-caf-sm8550" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8550/audio/pal" name="platform_vendor_qcom_opensource_arpal-lx" groups="qcom,kailua-audio" revision="refs/heads/halley-release-caf-sm8550" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8550/audio/primary-hal" name="platform_hardware_qcom_audio-ar" groups="qcom,kailua-audio" revision="refs/heads/halley-release-caf-sm8550" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8550/display" name="platform_hardware_qcom_display" groups="qcom" revision="refs/heads/halley-release-caf-sm8550" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8650/audio/pal" name="platform_vendor_qcom_opensource_arpal-lx" groups="qcom,lanai-audio" revision="refs/heads/halley-release-caf-sm8650" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8650/audio/primary-hal" name="platform_hardware_qcom_audio-ar" groups="qcom,lanai-audio" revision="refs/heads/halley-release-caf-sm8650" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8650/display" name="platform_hardware_qcom_display" groups="qcom" revision="refs/heads/halley-release-caf-sm8650" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8750/display/core" name="platform_vendor_qcom_opensource_display-core" groups="qcom" revision="refs/heads/halley-release-caf-sm8750" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8750/display/hal" name="platform_hardware_qcom_display" groups="qcom" revision="refs/heads/halley-release-caf-sm8750" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8850/audio/pal" name="platform_vendor_qcom_opensource_arpal-lx" groups="qcom,kaanapali-audio" revision="refs/heads/halley-release-caf-sm8850" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/sm8850/audio/primary-hal" name="platform_hardware_qcom_audio-ar" groups="qcom,kaanapali-audio" revision="refs/heads/halley-release-caf-sm8850" remote="cosmic-os" />
+  <project path="hardware/qcom-caf/wlan" name="platform_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" revision="refs/heads/halley-release-caf" remote="cosmic-os" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="platform_vendor_qcom_opensource_audio-hal_st-hal" groups="qcom,lahaina" remote="cosmic-os" />
+  <project path="vendor/qcom/opensource/vibrator" name="platform_vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" remote="cosmic-os" />
+
+</manifest>

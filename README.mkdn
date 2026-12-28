@@ -1,36 +1,45 @@
-LineageOS
+![Cosmic-OS Halley](https://raw.githubusercontent.com/Cosmic-OS/platform_vendor_cos/halley-release/branding/artwork/halley-header-1600x500.png)
+
+Cosmic-OS
 ===========
+
+Cosmic-OS Halley 17.0 is based on LineageOS and Android 17 QPR2.
 
 Getting started
 ---------------
 
-To get started with Android/LineageOS, you'll need to get familiar with [Source Control Tools](https://source.android.com/setup/develop).
+To get started with Android/Cosmic-OS, you'll need to get familiar with [Source Control Tools](https://source.android.com/setup/develop).
 
-To initialize your local repository using the LineageOS trees, use a command like this:
+To initialize your local repository using the Cosmic-OS trees, use a command like this:
 ```
-repo init -u https://github.com/LineageOS/android.git -b lineage-24.0 --git-lfs
+repo init -u https://github.com/Cosmic-OS/platform_manifest.git -b halley-release --git-lfs
 ```
 Then to sync up:
 ```
 repo sync
 ```
-Please see the [LineageOS Wiki](https://wiki.lineageos.org/) for building instructions, by device.
 
-
-Submitting patches
-------------------
-Patches are always welcome! Please submit your patches via LineageOS Gerrit!
-
-Simply follow our guide on [how to submit patches](https://wiki.lineageos.org/submitting-patch-howto.html).
-
-To view the status of your and others' patches, visit [LineageOS Gerrit Code Review](https://review.lineageos.org/).
-
-
-Buildbot
+Building
 --------
 
-All supported devices are built weekly and periodically as changes are committed to ensure the source trees remain buildable.
+Set up the environment:
+```
+source build/envsetup.sh
+```
+Build for your device:
+```
+brunch <device>
+```
+Device trees need a `cos.mk` which sets up a `cos_<device>` product. Dependencies go in `cos.dependencies`.
 
-You can view the current build statuses at [LineageOS Buildkite](https://buildkite.com/lineageos).
+To build an emulator image:
+```
+breakfast sdk_phone_x86_64
+mka emu_img_zip
+```
 
-Builds produced weekly by the buildbot can be downloaded from [LineageOS downloads](https://download.lineageos.org/).
+Credits
+-------
+
+* [LineageOS](https://github.com/LineageOS)
+* [Android Open Source Project](https://source.android.com)

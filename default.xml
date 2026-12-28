@@ -998,4 +998,6 @@
   </project>
 
   <include name="snippets/lineage.xml" />
+  <include name="snippets/cosmic-bridge.xml" />
+  <include name="snippets/cosmic.xml" />
 </manifest>
