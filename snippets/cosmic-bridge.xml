@@ -4,7 +4,6 @@
   <!-- Repos without lineage-24.2 -->
   <project path="external/openssh" name="platform_external_openssh" groups="pdk" remote="cosmic-os" />
   <project path="packages/apps/Seedvault" name="platform_packages_apps_Seedvault" remote="cosmic-os" />
-  <project path="packages/apps/Twelve" name="platform_packages_apps_Twelve" remote="cosmic-os" />
   <project path="packages/resources/devicesettings" name="platform_packages_resources_devicesettings" remote="cosmic-os" />
   <project path="tools/extract-utils" name="platform_tools_extract-utils" remote="cosmic-os" />
   <project path="hardware/qcom-caf/sm8250/audio" name="platform_hardware_qcom_audio" groups="qcom,kona" revision="refs/heads/halley-release-caf-sm8250" remote="cosmic-os" />
