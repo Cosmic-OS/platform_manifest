@@ -17,6 +17,7 @@
 
   <!-- Vendor -->
   <project path="vendor/cos" name="platform_vendor_cos" remote="cosmic-os" />
+  <project path="vendor/ota" name="platform_vendor_ota" remote="cosmic-os" />
 
   <!-- Device -->
   <project path="device/cosmic/atv" name="device_cosmic_atv" remote="cosmic-os" />
