@@ -17,6 +17,7 @@
 
   <!-- Vendor -->
   <project path="vendor/cos" name="platform_vendor_cos" remote="cosmic-os" />
+  <project path="vendor/gapps" name="MindTheGapps/vendor_gapps" revision="refs/heads/cinnamonbun" clone-depth="1" />
   <project path="vendor/ota" name="platform_vendor_ota" remote="cosmic-os" />
 
   <!-- Device -->
