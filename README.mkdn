@@ -30,7 +30,7 @@ Build for your device:
 ```
 brunch <device>
 ```
-Device trees need a `cos.mk` which sets up a `cos_<device>` product. Dependencies go in `cos.dependencies`.
+Device trees need a `cos_<device>.mk`, which is the product to build. Dependencies go in `cos.dependencies`.
 
 To build an emulator image:
 ```
