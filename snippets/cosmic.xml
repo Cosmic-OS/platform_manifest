@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+  <!-- Vehicles, which no phone needs -->
+  <remove-project name="device/google/sdv" />
+  <remove-project name="device/google/sdv_display_safety" />
+  <remove-project name="platform/external/impress-prebuilts" />
+  <remove-project name="platform/external/sdv/vsomeip" />
+  <remove-project name="platform/hardware/sdv/interfaces" />
+  <remove-project name="platform/packages/services/display_safety" />
+  <remove-project name="platform/system/software_defined_vehicle/automotive_services" />
+  <remove-project name="platform/system/software_defined_vehicle/common" />
+  <remove-project name="platform/system/software_defined_vehicle/health_monitor" />
+  <remove-project name="platform/system/software_defined_vehicle/lifecycle_management" />
+  <remove-project name="platform/system/software_defined_vehicle/middleware" />
+  <remove-project name="platform/system/software_defined_vehicle/orchestration" />
+  <remove-project name="platform/system/software_defined_vehicle/platform" />
+  <remove-project name="platform/system/software_defined_vehicle/samples" />
+  <remove-project name="platform/system/software_defined_vehicle/sdv_gateway" />
+  <remove-project name="platform/system/software_defined_vehicle/service_bundles_registry" />
+  <remove-project name="platform/system/software_defined_vehicle/some_ip" />
+  <remove-project name="platform/system/software_defined_vehicle/telemetry" />
+  <remove-project name="platform/system/software_defined_vehicle/tools" />
+  <remove-project name="platform/system/software_defined_vehicle/update_manager" />
+  <remove-project name="platform/system/software_defined_vehicle/vpm" />
+  <remove-project name="platform/system/software_defined_vehicle/vsidl" />
+
+  <!-- Kernel tests and OpenCL compiler -->
+  <remove-project name="platform/external/clspv" />
+  <remove-project name="platform/external/clvk" />
+  <remove-project name="platform/external/ltp" />
+  <remove-project name="platform/external/opencl/llvm-project" />
+
   <!-- Build -->
   <project path="build/make" name="platform_build" groups="pdk,sysui-studio" remote="cosmic-os" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -16,7 +46,14 @@
   <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="cosmic-os" />
 
   <!-- Vendor -->
-  <project path="vendor/cos" name="platform_vendor_cos" remote="cosmic-os" />
+  <project path="vendor/cos" name="platform_vendor_cos" remote="cosmic-os" >
+    <!-- Tests of what is removed above -->
+    <copyfile src="build/find-ignore" dest="platform_testing/libraries/automotive/display_safety/.find-ignore" />
+    <copyfile src="build/find-ignore" dest="platform_testing/libraries/sdv/.find-ignore" />
+    <copyfile src="build/find-ignore" dest="platform_testing/tests/automotive/display_safety/.find-ignore" />
+    <copyfile src="build/find-ignore" dest="platform_testing/tests/sdv/.find-ignore" />
+    <copyfile src="build/find-ignore" dest="test/vts-testcase/kernel/ltp/.find-ignore" />
+  </project>
   <project path="vendor/gapps" name="MindTheGapps/vendor_gapps" revision="refs/heads/cinnamonbun" clone-depth="1" />
   <project path="vendor/ota" name="platform_vendor_ota" remote="cosmic-os" />
 
