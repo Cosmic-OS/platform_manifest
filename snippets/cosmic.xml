@@ -38,6 +38,7 @@
   <project path="packages/modules/Permission" name="platform_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="cosmic-os" />
   <project path="packages/services/Car" name="platform_packages_services_Car" groups="pdk-cw-fs,pdk-fs" remote="cosmic-os" />
   <project path="system/core" name="LineageOS/android_system_core" groups="pdk" />
+  <project path="system/memory/libdmabufheap" name="platform_system_memory_libdmabufheap" groups="pdk" remote="cosmic-os" />
 
   <!-- Hardware -->
   <project path="hardware/cosmic/compat" name="platform_hardware_cosmic_compat" remote="cosmic-os" />
