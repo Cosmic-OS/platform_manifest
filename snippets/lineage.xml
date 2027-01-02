@@ -24,7 +24,6 @@
   <project path="external/unrar" name="LineageOS/android_external_unrar" revision="refs/heads/lineage-24.0" />
   <project path="external/vim" name="LineageOS/android_external_vim" revision="refs/heads/lineage-24.0" />
   <project path="packages/apps/Aperture" name="LineageOS/android_packages_apps_Aperture" revision="refs/heads/lineage-24.0" />
-  <project path="packages/apps/AudioFX" name="LineageOS/android_packages_apps_AudioFX" revision="refs/heads/lineage-24.0" />
   <project path="packages/apps/Backgrounds" name="LineageOS/android_packages_apps_Backgrounds" revision="refs/heads/lineage-24.0" />
   <project path="packages/apps/Camelot" name="LineageOS/android_packages_apps_Camelot" revision="refs/heads/lineage-24.0" />
   <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" revision="refs/heads/lineage-24.0" />
